@@ -8,10 +8,10 @@
 
 int fact(int n){
     if(n==0){
-        return;
+        return 1;
     }
     else{
-        return multiply(n);
+        return n * fact(n-1);
     }
 }
 
@@ -20,5 +20,7 @@ int main(){
     printf("Enter a Number to Find Factorial: ");
     scanf("%d", &num);
 
+    int factorial = fact(num);
+    printf("Factorial of %d = %d", num, factorial);
 
 }
