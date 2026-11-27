@@ -71,7 +71,8 @@ float calculateProperty(void *shapePtr, int propertyType){
             float l1 = length(t->x1, t->x2, t->y1, t->y2);
             float l2 = length(t->x2, t->x3, t->y2, t->y3);
             float l3 = length(t->x1, t->x3, t->y1, t->y3);
-            if(propertyType == AREA) return 9999;                                                  /// FIX THIS
+            float s = (l1 + l2 + l3) / 2;
+            if(propertyType == AREA) return sqrtf(s * (s - l1) * (s - l2) * (s - l3));                                               /// FIX THIS
             else if(propertyType == PERIMETER) return (l1 + l2 + l3);
             else return -1;
             break;
