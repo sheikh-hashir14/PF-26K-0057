@@ -1,3 +1,7 @@
+// MUHAMMAD HASHIR
+// 26K-0057
+// BAI-1B
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
